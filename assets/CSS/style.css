@@ -6,5 +6,16 @@ body {
   justify-content: center;
 }
 #img {
-  border: 5px solid;
+  border: 30px solid;
+}
+.background {
+  background-image: url(../imgs/DunkingShrimp.jpeg);
+  background-position: center;
+  position: absolute;
+  height: 626px;
+  width: 650px;
+  border: 10px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
